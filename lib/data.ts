@@ -452,31 +452,41 @@ export type GalleryImage = {
 
 export const gallery: GalleryImage[] = [
   {
-    id: "photo-1",
-    src: "/images/gallery/photo-1.jpeg",
+    id: "gallery-1",
+    src: "/images/gallery/gallery-1.jpeg",
     alt: {
-      en: "Narmada Saving & Credit Co-operative office — photograph 1",
-      ne: "नर्मदा बचत तथा ऋण सहकारी संस्थाको कार्यालय — तस्बिर १",
+      en: "Narmada Saving & Credit Co-operative office photograph",
+      ne: "नर्मदा बचत तथा ऋण सहकारी संस्था लि. को कार्यालयको तस्बिर",
     },
     category: "office",
     span: "wide",
   },
   {
-    id: "photo-2",
-    src: "/images/gallery/photo-2.jpeg",
+    id: "gallery-2",
+    src: "/images/gallery/gallery-2.jpeg",
     alt: {
-      en: "Narmada Saving & Credit Co-operative office — photograph 2",
-      ne: "नर्मदा बचत तथा ऋण सहकारी संस्थाको कार्यालय — तस्बिर २",
+      en: "Narmada Saving & Credit Co-operative office photograph",
+      ne: "नर्मदा बचत तथा ऋण सहकारी संस्था लि. को कार्यालयको तस्बिर",
     },
     category: "office",
     span: "normal",
   },
   {
-    id: "photo-3",
-    src: "/images/gallery/photo-3.jpeg",
+    id: "gallery-3",
+    src: "/images/gallery/gallery-3.jpeg",
     alt: {
-      en: "Narmada Saving & Credit Co-operative office — photograph 3",
-      ne: "नर्मदा बचत तथा ऋण सहकारी संस्थाको कार्यालय — तस्बिर ३",
+      en: "Narmada Saving & Credit Co-operative office photograph",
+      ne: "नर्मदा बचत तथा ऋण सहकारी संस्था लि. को कार्यालयको तस्बिर",
+    },
+    category: "office",
+    span: "tall",
+  },
+  {
+    id: "gallery-4",
+    src: "/images/gallery/gallery-4.jpeg",
+    alt: {
+      en: "Narmada Saving & Credit Co-operative office photograph",
+      ne: "नर्मदा बचत तथा ऋण सहकारी संस्था लि. को कार्यालयको तस्बिर",
     },
     category: "office",
     span: "normal",

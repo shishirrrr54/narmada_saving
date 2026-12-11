@@ -27,11 +27,11 @@ export function Footer() {
 
   const quickLinks = [
     { label: t.nav.about, href: "/about" },
-    { label: t.nav.chairman, href: "/about/chairman-message" },
-    { label: t.nav.board, href: "/about/board-of-directors" },
+    { label: t.nav.services, href: "/services" },
+    { label: t.nav.rates, href: "/rates" },
     { label: t.nav.notice, href: "/news/notices" },
-    { label: t.footer.office, href: "/service-centers" },
     { label: t.nav.gallery, href: "/gallery" },
+    { label: t.home.tools.items.downloads, href: "/downloads" },
     { label: t.nav.contact, href: "/contact" },
   ];
 
