@@ -10,9 +10,11 @@ import { extras } from "@/lib/translations";
 export function AdminLogin({
   configured,
   purpose = "vendors",
+  status,
 }: {
   configured: boolean;
   purpose?: "website" | "vendors";
+  status?: { user: boolean; password: boolean; session: boolean };
 }) {
   const { lang } = useLanguage();
   const x = extras[lang].admin;
@@ -75,6 +77,11 @@ export function AdminLogin({
                     <p className="mt-3 text-xs leading-5 text-muted">
                       After saving, redeploy the project so the new variables are applied.
                     </p>
+                    {status ? (
+                      <p className="mt-3 rounded-md bg-white/70 px-3 py-2 font-mono text-[11px] text-body">
+                        Detected: VENDOR_ADMIN_USER={String(status.user)}, VENDOR_ADMIN_PASSWORD={String(status.password)}, VENDOR_ADMIN_SESSION_SECRET={String(status.session)}
+                      </p>
+                    ) : null}
                   </div>
                 </div>
               </div>

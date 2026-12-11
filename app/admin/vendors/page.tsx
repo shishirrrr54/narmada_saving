@@ -21,7 +21,12 @@ export default async function Page() {
   const authed = verifyAdminToken(store.get(ADMIN_COOKIE)?.value);
 
   if (!authed) {
-    return <AdminLogin configured={adminConfigured()} />;
+    const status = {
+      user: Boolean(process.env.VENDOR_ADMIN_USER),
+      password: Boolean(process.env.VENDOR_ADMIN_PASSWORD),
+      session: Boolean(process.env.VENDOR_ADMIN_SESSION_SECRET),
+    };
+    return <AdminLogin configured={adminConfigured()} status={status} />;
   }
 
   const submissions = await readVendors();
