@@ -59,9 +59,24 @@ export function AdminLogin({
             <p className="mt-2 text-sm leading-6 text-body">{subtitle}</p>
 
             {!configured ? (
-              <div className="mt-5 flex items-start gap-2.5 rounded-xl border border-gold/30 bg-gold/10 px-4 py-3 text-sm text-heading">
-                <ShieldAlert className="mt-0.5 size-4 shrink-0 text-gold-hover" aria-hidden />
-                <p>{x.notConfigured}</p>
+              <div className="mt-5 rounded-xl border border-gold/30 bg-gold/10 px-4 py-4 text-sm text-heading">
+                <div className="flex items-start gap-2.5">
+                  <ShieldAlert className="mt-0.5 size-4 shrink-0 text-gold-hover" aria-hidden />
+                  <div>
+                    <p className="font-semibold">Admin login is not configured</p>
+                    <p className="mt-1 leading-6 text-body">
+                      Set these in Vercel → Project Settings → Environment Variables, then redeploy:
+                    </p>
+                    <ul className="mt-2 list-disc space-y-1 pl-5 font-mono text-xs text-body">
+                      <li>VENDOR_ADMIN_USER</li>
+                      <li>VENDOR_ADMIN_PASSWORD</li>
+                      <li>VENDOR_ADMIN_SESSION_SECRET <span className="font-sans text-muted">(recommended)</span></li>
+                    </ul>
+                    <p className="mt-3 text-xs leading-5 text-muted">
+                      After saving, redeploy the project so the new variables are applied.
+                    </p>
+                  </div>
+                </div>
               </div>
             ) : (
               <form onSubmit={onSubmit} className="mt-6 space-y-4" noValidate>
