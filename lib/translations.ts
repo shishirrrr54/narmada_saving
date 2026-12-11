@@ -124,7 +124,7 @@ const en = {
     youthCommittee: "Youth & Social Responsibility Committee",
     operationCommittee: "Office Operations Committee",
     management: "Head Office Management Team",
-    serviceCenterHeads: "Office Heads",
+    serviceCenterHeads: "कार्यालय / शाखा प्रमुखहरू",
     loanSubCommittee: "Loan Sub-Committee",
     headOfficeTeam: "Head Office Team",
     branchOfficeTeam: "Branch Office Team",

@@ -76,6 +76,11 @@ function updateAtPath(value: unknown, path: PathPart[], nextValue: unknown): unk
 }
 
 function labelFor(key: string) {
+  const labels: Record<string, string> = {
+    serviceCenterHeads: "Office / Branch Heads",
+    serviceCenters: "Office / Branch Locations",
+  };
+  if (labels[key]) return labels[key];
   return key
     .replace(/([a-z0-9])([A-Z])/g, "$1 $2")
     .replace(/[_-]+/g, " ")
