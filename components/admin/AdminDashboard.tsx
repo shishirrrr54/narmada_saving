@@ -509,7 +509,7 @@ export function AdminDashboard() {
         category: "office",
         span: "normal",
       };
-      setDraft((current) => ({ ...current, gallery: [...(current.gallery as any[]), item] } as SiteContent));
+      setDraft((current) => ({ ...current, gallery: [...(current.gallery as SiteContent["gallery"]), item] } as SiteContent));
       setNotice("Photo uploaded. Save changes to publish it on the website.");
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "Image upload failed.");
@@ -728,13 +728,13 @@ export function AdminDashboard() {
                   </div>
                 </div>
 
-                {(!draft.gallery || (draft.gallery as any[]).length === 0) ? (
+                {(!draft.gallery || (draft.gallery as SiteContent["gallery"]).length === 0) ? (
                   <div className="mt-5 rounded-xl border border-dashed border-line px-5 py-10 text-center text-sm text-muted">
                     No gallery photos yet. Upload a photo to get started.
                   </div>
                 ) : (
                   <ul className="mt-5 grid gap-4 sm:grid-cols-2">
-                    {(draft.gallery as any[]).map((item: any, index: number) => (
+                    {(draft.gallery as SiteContent["gallery"]).map((item: SiteContent["gallery"][number], index: number) => (
                       <li key={item.id ?? index} className="rounded-xl border border-line bg-surface p-3">
                         <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-alt">
                           {item.src ? (
@@ -798,7 +798,7 @@ export function AdminDashboard() {
                                 if (!confirm("Delete this photo from the gallery?")) return;
                                 setDraft((current) => ({
                                   ...current,
-                                  gallery: (current.gallery as any[]).filter((_, i) => i !== index),
+                                  gallery: (current.gallery as SiteContent["gallery"]).filter((_, i) => i !== index),
                                 }) as SiteContent);
                                 setNotice("Photo removed. Save changes to publish.");
                               }}
