@@ -13,6 +13,7 @@ import {
   Inbox,
   LogOut,
   Save,
+  Trash2,
   Upload,
 } from "lucide-react";
 import { useSiteContent } from "@/components/providers/SiteContentProvider";
@@ -477,7 +478,39 @@ export function AdminDashboard() {
           : "Image upload failed. Please try again.");
       }
       update(path, result.url);
-      setNotice("Image uploaded. Save content to publish the change.");
+      setNotice("Image uploaded. Save changes to publish it on the website.");
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Image upload failed.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function uploadNewGalleryPhoto(file: File) {
+    setBusy(true);
+    setError("");
+    try {
+      const formData = new FormData();
+      formData.set("file", file);
+      const response = await fetch("/api/admin/media", { method: "POST", body: formData });
+      const result = await response.json();
+      if (!response.ok || typeof result.url !== "string") {
+        throw new Error(result.code === "invalidFileType"
+          ? "Choose a valid JPEG, PNG or WebP image."
+          : "Image upload failed. Please try again.");
+      }
+      const item = {
+        id: `gallery-${Date.now()}`,
+        src: result.url,
+        alt: {
+          en: "Narmada Saving & Credit Co-operative office photograph",
+          ne: "नर्मदा बचत तथा ऋण सहकारी संस्था लि. को कार्यालयको तस्बिर",
+        },
+        category: "office",
+        span: "normal",
+      };
+      setDraft((current) => ({ ...current, gallery: [...(current.gallery as any[]), item] } as SiteContent));
+      setNotice("Photo uploaded. Save changes to publish it on the website.");
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "Image upload failed.");
     } finally {
@@ -587,6 +620,13 @@ export function AdminDashboard() {
                 {messages.filter((message) => !message.readAt).length}
               </span>
             </button>
+            <button
+              type="button"
+              onClick={() => setTab("gallery-manager")}
+              className={`mt-1 flex w-full items-center gap-2 rounded-lg px-3 py-2.5 text-left text-sm font-semibold ${tab === "gallery-manager" ? "bg-brand-tint text-brand-ink" : "text-body hover:bg-alt"}`}
+            >
+              <ImagePlus className="size-4" /> Gallery photos
+            </button>
             {groups.map((group) => (
               <button
                 key={group.id}
@@ -655,6 +695,130 @@ export function AdminDashboard() {
                     ))}
                   </ul>
                 )}
+              </section>
+            ) : tab === "gallery-manager" ? (
+              <section>
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <h2 className="text-xl font-semibold">Gallery photos</h2>
+                    <p className="mt-1 text-sm text-muted">
+                      Upload, edit, or delete photos shown on the public gallery page. Save changes after editing.
+                    </p>
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    <label className={`btn-secondary ${busy ? "pointer-events-none opacity-60" : "cursor-pointer"}`}>
+                      <Upload className="size-4" aria-hidden />
+                      Upload photo
+                      <input
+                        className="sr-only"
+                        type="file"
+                        accept="image/jpeg,image/png,image/webp"
+                        disabled={busy}
+                        onChange={(event) => {
+                          const file = event.target.files?.[0];
+                          if (file) void uploadNewGalleryPhoto(file);
+                          event.currentTarget.value = "";
+                        }}
+                      />
+                    </label>
+                    <button type="button" onClick={() => void saveContent()} className="btn-solid" disabled={busy}>
+                      <Save className="size-4" aria-hidden />
+                      {busy ? "Working…" : "Save changes"}
+                    </button>
+                  </div>
+                </div>
+
+                {(!draft.gallery || (draft.gallery as any[]).length === 0) ? (
+                  <div className="mt-5 rounded-xl border border-dashed border-line px-5 py-10 text-center text-sm text-muted">
+                    No gallery photos yet. Upload a photo to get started.
+                  </div>
+                ) : (
+                  <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+                    {(draft.gallery as any[]).map((item: any, index: number) => (
+                      <li key={item.id ?? index} className="rounded-xl border border-line bg-surface p-3">
+                        <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-alt">
+                          {item.src ? (
+                            // eslint-disable-next-line @next/next/no-img-element
+                            <img src={item.src} alt={item.alt?.en || "Gallery photo"} className="h-full w-full object-cover" />
+                          ) : (
+                            <div className="flex h-full items-center justify-center text-sm text-muted">No image</div>
+                          )}
+                        </div>
+
+                        <div className="mt-3 space-y-3">
+                          <label className="block">
+                            <span className="field-label">Replace photo</span>
+                            <input
+                              className="block w-full text-xs text-body file:mr-3 file:rounded-md file:border file:border-line file:bg-white file:px-3 file:py-2 file:text-xs file:font-semibold file:text-heading"
+                              type="file"
+                              accept="image/jpeg,image/png,image/webp"
+                              disabled={busy}
+                              onChange={(event) => {
+                                const file = event.target.files?.[0];
+                                if (file) void uploadImage(["gallery", index, "src"], file);
+                                event.currentTarget.value = "";
+                              }}
+                            />
+                          </label>
+                          <label className="block">
+                            <span className="field-label">Caption (English)</span>
+                            <input
+                              className="field"
+                              value={item.alt?.en ?? ""}
+                              onChange={(e) => update(["gallery", index, "alt", "en"], e.target.value)}
+                            />
+                          </label>
+                          <label className="block">
+                            <span className="field-label">Caption (Nepali)</span>
+                            <input
+                              className="field"
+                              value={item.alt?.ne ?? ""}
+                              onChange={(e) => update(["gallery", index, "alt", "ne"], e.target.value)}
+                            />
+                          </label>
+                          <label className="block">
+                            <span className="field-label">Category</span>
+                            <select
+                              className="field"
+                              value={item.category ?? "office"}
+                              onChange={(e) => update(["gallery", index, "category"], e.target.value)}
+                            >
+                              <option value="office">Office</option>
+                              <option value="events">Events</option>
+                              <option value="community">Community</option>
+                              <option value="training">Training</option>
+                            </select>
+                          </label>
+                          <div className="flex items-center justify-between gap-3 pt-1">
+                            <span className="text-xs text-muted">{item.src ? "Photo ready" : "Missing image"}</span>
+                            <button
+                              type="button"
+                              className="inline-flex items-center gap-1.5 rounded-lg border border-danger/30 px-3 py-2 text-xs font-semibold text-danger hover:bg-danger/5"
+                              onClick={() => {
+                                if (!confirm("Delete this photo from the gallery?")) return;
+                                setDraft((current) => ({
+                                  ...current,
+                                  gallery: (current.gallery as any[]).filter((_, i) => i !== index),
+                                }) as SiteContent);
+                                setNotice("Photo removed. Save changes to publish.");
+                              }}
+                            >
+                              <Trash2 className="size-3.5" aria-hidden />
+                              Delete
+                            </button>
+                          </div>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+
+                <div className="mt-5 flex justify-end">
+                  <button type="button" onClick={() => void saveContent()} className="btn-solid" disabled={busy}>
+                    <Save className="size-4" aria-hidden />
+                    {busy ? "Working…" : "Save changes"}
+                  </button>
+                </div>
               </section>
             ) : selectedGroup ? (
               <section>
