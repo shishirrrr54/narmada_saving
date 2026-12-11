@@ -1,0 +1,202 @@
+{
+  "effectiveFrom": {
+    "en": "As approved by the board",
+    "ne": "सञ्चालक समितिबाट स्वीकृत"
+  },
+  "effectiveFromISO": "",
+  "note": {
+    "en": "Rates are indicative and may change. Please confirm the current approved rates and terms at the cooperative office.",
+    "ne": "दरहरू सङ्केतात्मक हुन् र परिवर्तन हुन सक्छन्। हालको स्वीकृत दर र सर्तका लागि सहकारी कार्यालयमा पुष्टि गर्नुहोस्।"
+  },
+  "loanTypes": [
+    {
+      "key": "housing",
+      "label": { "en": "Housing", "ne": "आवास" },
+      "rate": 11.0,
+      "defaultMonths": 240
+    },
+    {
+      "key": "agriculture",
+      "label": { "en": "Agriculture", "ne": "कृषि" },
+      "rate": 10.5,
+      "defaultMonths": 24
+    },
+    {
+      "key": "education",
+      "label": { "en": "Education", "ne": "शिक्षा" },
+      "rate": 10.5,
+      "defaultMonths": 60
+    },
+    {
+      "key": "business",
+      "label": { "en": "Business", "ne": "व्यवसाय" },
+      "rate": 12.0,
+      "defaultMonths": 120
+    },
+    {
+      "key": "personal",
+      "label": { "en": "Personal", "ne": "व्यक्तिगत" },
+      "rate": 11.5,
+      "defaultMonths": 60
+    },
+    {
+      "key": "enterprise",
+      "label": { "en": "Enterprise", "ne": "उद्यम" },
+      "rate": 12.0,
+      "defaultMonths": 120
+    },
+    {
+      "key": "emergency",
+      "label": { "en": "Emergency", "ne": "आपतकालीन" },
+      "rate": 12.5,
+      "defaultMonths": 12
+    }
+  ],
+  "savingDeposit": {
+    "title": { "en": "Saving Deposit", "ne": "बचत निक्षेप" },
+    "description": {
+      "en": "Our savings schemes encourage members to develop regular saving habits while earning attractive interest. Members can choose a savings option according to their financial needs and convenience.",
+      "ne": "हाम्रा बचत योजनाहरूले सदस्यहरूलाई आकर्षक ब्याज कमाउँदै नियमित बचत गर्ने बानी विकास गर्न प्रोत्साहित गर्छन्। सदस्यहरूले आफ्नो आर्थिक आवश्यकता र सुविधाअनुसार बचत विकल्प छान्न सक्छन्।"
+    },
+    "columns": {
+      "product": { "en": "Saving Scheme", "ne": "बचत योजना" },
+      "rate": { "en": "Interest rate (p.a.)", "ne": "ब्याज दर (वार्षिक)" },
+      "minimum": { "en": "Minimum balance", "ne": "न्यूनतम मौज्दात" },
+      "notes": { "en": "Notes", "ne": "टिप्पणी" }
+    },
+    "rows": [
+      {
+        "product": { "en": "Regular Savings", "ne": "नियमित बचत" },
+        "rate": "4.00%",
+        "minimum": "—",
+        "notes": { "en": "Simple regular member savings.", "ne": "सदस्यको साधारण नियमित बचत।" }
+      },
+      {
+        "product": { "en": "Daily Savings", "ne": "दैनिक बचत" },
+        "rate": "4.50%",
+        "minimum": "—",
+        "notes": { "en": "Save small amounts daily.", "ne": "दैनिक थोरै रकम बचत।" }
+      },
+      {
+        "product": { "en": "Monthly Savings", "ne": "मासिक बचत" },
+        "rate": "4.50%",
+        "minimum": "—",
+        "notes": { "en": "Fixed monthly deposit.", "ne": "निश्चित मासिक जम्मा।" }
+      },
+      {
+        "product": { "en": "Children's Savings", "ne": "बाल बचत" },
+        "rate": "4.50%",
+        "minimum": "—",
+        "notes": { "en": "For children's future.", "ne": "बालबालिकाको भविष्यका लागि।" }
+      },
+      {
+        "product": { "en": "Senior Citizens Savings", "ne": "जेष्ठ नागरिक बचत" },
+        "rate": "5.00%",
+        "minimum": "—",
+        "notes": { "en": "For senior members.", "ne": "जेष्ठ सदस्यहरूका लागि।" }
+      },
+      {
+        "product": { "en": "Special Savings", "ne": "विशेष बचत" },
+        "rate": "4.50%",
+        "minimum": "—",
+        "notes": { "en": "Flexible goal-based saving.", "ne": "लचिलो लक्ष्यमुख्य बचत।" }
+      }
+    ]
+  },
+  "termDeposit": {
+    "title": { "en": "Term Deposit", "ne": "मुद्दती निक्षेप" },
+    "description": {
+      "en": "Term Deposit allows members to deposit a fixed amount for a selected period and earn interest according to the applicable deposit rate.",
+      "ne": "मुद्दती निक्षेपले सदस्यहरूलाई छानिएको अवधिका लागि निश्चित रकम जम्मा गर्न र लागू निक्षेप दरअनुसार ब्याज कमाउन अनुमति दिन्छ।"
+    },
+    "columns": {
+      "product": { "en": "Deposit Period", "ne": "निक्षेप अवधि" },
+      "rate": { "en": "Interest rate (p.a.)", "ne": "ब्याज दर (वार्षिक)" },
+      "minimum": { "en": "Minimum deposit", "ne": "न्यूनतम निक्षेप" },
+      "notes": { "en": "Notes", "ne": "टिप्पणी" }
+    },
+    "rows": [
+      {
+        "product": { "en": "Three Months", "ne": "तीन महिना" },
+        "rate": "5.00%",
+        "minimum": "—",
+        "notes": { "en": "Fixed term of 3 months.", "ne": "३ महिनाको मुद्दती अवधि।" }
+      },
+      {
+        "product": { "en": "Six Months", "ne": "छ महिना" },
+        "rate": "5.50%",
+        "minimum": "—",
+        "notes": { "en": "Fixed term of 6 months.", "ne": "६ महिनाको मुद्दती अवधि।" }
+      },
+      {
+        "product": { "en": "One Year", "ne": "एक वर्ष" },
+        "rate": "6.00%",
+        "minimum": "—",
+        "notes": { "en": "Fixed term of 1 year.", "ne": "१ वर्षको मुद्दती अवधि।" }
+      },
+      {
+        "product": { "en": "Two Years", "ne": "दुई वर्ष" },
+        "rate": "6.50%",
+        "minimum": "—",
+        "notes": { "en": "Fixed term of 2 years.", "ne": "२ वर्षको मुद्दती अवधि।" }
+      }
+    ]
+  },
+  "loan": {
+    "title": { "en": "Loan", "ne": "ऋण" },
+    "description": {
+      "en": "We provide different loan facilities to support members' personal, educational, agricultural and business needs. Loans are provided according to membership eligibility, repayment capacity, security requirements and approved cooperative policies.",
+      "ne": "हामी सदस्यहरूको व्यक्तिगत, शैक्षिक, कृषि र व्यावसायिक आवश्यकतालाई सहयोग गर्न विभिन्न ऋण सुविधाहरू प्रदान गर्दछौं। ऋण सदस्यता योग्यता, भुक्तानी क्षमता, धितो आवश्यकता र स्वीकृत सहकारी नीतिअनुसार प्रदान गरिन्छ।"
+    },
+    "columns": {
+      "product": { "en": "Loan Scheme", "ne": "ऋण योजना" },
+      "rate": { "en": "Interest rate (p.a.)", "ne": "ब्याज दर (वार्षिक)" },
+      "minimum": { "en": "Maximum / limit", "ne": "अधिकतम / सीमा" },
+      "notes": { "en": "Notes", "ne": "टिप्पणी" }
+    },
+    "rows": [
+      {
+        "product": { "en": "Agriculture Loan", "ne": "कृषि ऋण" },
+        "rate": "10.50%",
+        "minimum": "—",
+        "notes": { "en": "Financing for farming activities.", "ne": "कृषि कार्यका लागि वित्त।" }
+      },
+      {
+        "product": { "en": "Education Loan", "ne": "शैक्षिक ऋण" },
+        "rate": "10.50%",
+        "minimum": "—",
+        "notes": { "en": "Loan for education expenses.", "ne": "शैक्षिक खर्चका लागि ऋण।" }
+      },
+      {
+        "product": { "en": "Housing Loan", "ne": "आवास ऋण" },
+        "rate": "11.00%",
+        "minimum": "—",
+        "notes": { "en": "Home and land development.", "ne": "घर र जग्गा विकास।" }
+      },
+      {
+        "product": { "en": "Personal Loan", "ne": "व्यक्तिगत ऋण" },
+        "rate": "11.50%",
+        "minimum": "—",
+        "notes": { "en": "General personal financial needs.", "ne": "सामान्य व्यक्तिगत आर्थिक आवश्यकता।" }
+      },
+      {
+        "product": { "en": "Business Loan", "ne": "व्यावसायिक ऋण" },
+        "rate": "12.00%",
+        "minimum": "—",
+        "notes": { "en": "Working capital and business needs.", "ne": "कार्यशील पुँजी र व्यावसायिक आवश्यकता।" }
+      },
+      {
+        "product": { "en": "Enterprise Loan", "ne": "उद्यम ऋण" },
+        "rate": "12.00%",
+        "minimum": "—",
+        "notes": { "en": "Support for enterprise growth.", "ne": "उद्यम वृद्धिका लागि सहयोग।" }
+      },
+      {
+        "product": { "en": "Emergency Loan", "ne": "आपतकालीन ऋण" },
+        "rate": "12.50%",
+        "minimum": "—",
+        "notes": { "en": "Quick support for urgent needs.", "ne": "आपतकालीन आवश्यकताका लागि द्रुत सहयोग।" }
+      }
+    ]
+  }
+}

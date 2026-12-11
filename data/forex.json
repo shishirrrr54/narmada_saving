@@ -1,0 +1,34 @@
+{
+  "source": "Nepal Rastra Bank",
+  "sourceUrl": "https://www.nrb.org.np/forex/",
+  "lastUpdated": "2026-12-04",
+  "publishedOn": "2026-12-04 00:00:23",
+  "note": {
+    "en": "Saved snapshot of Nepal Rastra Bank published rates. It is shown only when the live NRB feed cannot be reached, and is labelled as a snapshot rather than a live rate.",
+    "ne": "नेपाल राष्ट्र बैङ्कले प्रकाशित गरेको दरको सुरक्षित प्रतिलिपि। प्रत्यक्ष एनआरबी फिड उपलब्ध नभएको अवस्थामा मात्र देखाइन्छ र लाइभ दर नभई प्रतिलिपि भनी स्पष्ट रूपमा लेबल गरिन्छ।"
+  },
+  "rates": [
+    { "code": "INR", "name": "Indian Rupee", "unit": 100, "buy": 160.0, "sell": 160.15 },
+    { "code": "USD", "name": "U.S. Dollar", "unit": 1, "buy": 148.44, "sell": 149.04 },
+    { "code": "EUR", "name": "European Euro", "unit": 1, "buy": 160.92, "sell": 161.57 },
+    { "code": "GBP", "name": "UK Pound Sterling", "unit": 1, "buy": 192.65, "sell": 193.42 },
+    { "code": "CHF", "name": "Swiss Franc", "unit": 1, "buy": 175.15, "sell": 175.86 },
+    { "code": "AUD", "name": "Australian Dollar", "unit": 1, "buy": 98.5, "sell": 98.9 },
+    { "code": "CAD", "name": "Canadian Dollar", "unit": 1, "buy": 104.17, "sell": 104.59 },
+    { "code": "SGD", "name": "Singapore Dollar", "unit": 1, "buy": 114.75, "sell": 115.21 },
+    { "code": "JPY", "name": "Japanese Yen", "unit": 10, "buy": 9.26, "sell": 9.3 },
+    { "code": "CNY", "name": "Chinese Yuan", "unit": 1, "buy": 22.3, "sell": 22.39 },
+    { "code": "SAR", "name": "Saudi Arabian Riyal", "unit": 1, "buy": 39.55, "sell": 39.71 },
+    { "code": "QAR", "name": "Qatari Riyal", "unit": 1, "buy": 40.72, "sell": 40.89 },
+    { "code": "THB", "name": "Thai Baht", "unit": 1, "buy": 4.38, "sell": 4.4 },
+    { "code": "AED", "name": "UAE Dirham", "unit": 1, "buy": 40.41, "sell": 40.58 },
+    { "code": "MYR", "name": "Malaysian Ringgit", "unit": 1, "buy": 35.61, "sell": 35.76 },
+    { "code": "KRW", "name": "South Korean Won", "unit": 100, "buy": 11.23, "sell": 11.28 },
+    { "code": "SEK", "name": "Swedish Kroner", "unit": 1, "buy": 14.35, "sell": 14.4 },
+    { "code": "DKK", "name": "Danish Kroner", "unit": 1, "buy": 21.53, "sell": 21.62 },
+    { "code": "HKD", "name": "Hong Kong Dollar", "unit": 1, "buy": 18.95, "sell": 19.03 },
+    { "code": "KWD", "name": "Kuwaity Dinar", "unit": 1, "buy": 479.61, "sell": 481.55 },
+    { "code": "BHD", "name": "Bahrain Dinar", "unit": 1, "buy": 393.69, "sell": 395.28 },
+    { "code": "OMR", "name": "Omani Rial", "unit": 1, "buy": 385.55, "sell": 387.11 }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "groups": [
+    {
+      "id": "regulators",
+      "title": { "en": "Regulators", "ne": "नियामक निकाय" },
+      "links": [
+        {
+          "name": "Department of Cooperatives",
+          "nameNe": "सहकारी विभाग",
+          "description": {
+            "en": "Registration, regulation and supervision of cooperatives in Nepal.",
+            "ne": "नेपालमा सहकारीको दर्ता, नियमन र सुपरिवेक्षण।"
+          },
+          "url": "https://www.deoc.gov.np"
+        },
+        {
+          "name": "Ministry of Land Management, Cooperatives and Poverty Alleviation",
+          "nameNe": "भूमि व्यवस्था, सहकारी तथा गरिबी निवारण मन्त्रालय",
+          "description": {
+            "en": "Federal ministry responsible for cooperative policy and legislation.",
+            "ne": "सहकारी नीति र कानुनका लागि जिम्मेवार संघीय मन्त्रालय।"
+          },
+          "url": "https://molcpa.gov.np"
+        },
+        {
+          "name": "Nepal Rastra Bank",
+          "nameNe": "नेपाल राष्ट्र बैङ्क",
+          "description": {
+            "en": "Central bank of Nepal; publishes foreign exchange rates and monetary policy.",
+            "ne": "नेपालको केन्द्रीय बैङ्क; विदेशी विनिमय दर र मौद्रिक नीति प्रकाशित गर्छ।"
+          },
+          "url": "https://www.nrb.org.np"
+        }
+      ]
+    },
+    {
+      "id": "affiliation",
+      "title": { "en": "Affiliation", "ne": "सम्बद्धता" },
+      "links": [
+        {
+          "name": "NEFSCUN 32nd AGM Representative List (2023)",
+          "nameNe": "नेफ्स्कुन ३२औँ वार्षिक साधारणसभा प्रतिनिधि सूची (२०२३)",
+          "description": {
+            "en": "Narmada Saving and Credit Co-operative Ltd. is listed as entry 233 (ID 2197), Bagmati Province, Chitwan.",
+            "ne": "नर्मदा बचत तथा ऋण सहकारी संस्था लि. बागमती प्रदेश, चितवनबाट क्रम संख्या २३३ (आईडी २१९७) मा सूचीकृत छ।"
+          },
+          "url": "https://www.nefscun.org.np/wp-content/uploads/2023/12/32-AGM-Rep-List.pdf"
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "title": { "en": "Government services", "ne": "सरकारी सेवाहरू" },
+      "links": [
+        {
+          "name": "Inland Revenue Department",
+          "nameNe": "आन्तरिक राजस्व विभाग",
+          "description": {
+            "en": "Tax registration, returns and taxpayer services.",
+            "ne": "कर दर्ता, विवरण र करदाता सेवाहरू।"
+          },
+          "url": "https://ird.gov.np"
+        },
+        {
+          "name": "Office of the Company Registrar",
+          "nameNe": "कम्पनी रजिस्ट्रारको कार्यालय",
+          "description": {
+            "en": "Company registration and official company records.",
+            "ne": "कम्पनी दर्ता र आधिकारिक कम्पनी अभिलेख।"
+          },
+          "url": "https://ocr.gov.np"
+        },
+        {
+          "name": "Department of Land Management and Archives",
+          "nameNe": "भूमि व्यवस्थापन तथा अभिलेख विभाग",
+          "description": {
+            "en": "Land records, measurements and land administration services.",
+            "ne": "जग्गा अभिलेख, नापजाँच र भूमि प्रशासन सेवाहरू।"
+          },
+          "url": "https://dolma.gov.np"
+        },
+        {
+          "name": "Nepal Government Portal",
+          "nameNe": "नेपाल सरकार पोर्टल",
+          "description": {
+            "en": "Official gateway to Government of Nepal services and information.",
+            "ne": "नेपाल सरकारका सेवा र जानकारीको आधिकारिक प्रवेशद्वार।"
+          },
+          "url": "https://nepal.gov.np"
+        }
+      ]
+    },
+    {
+      "id": "partners",
+      "title": { "en": "Partners", "ne": "साझेदारहरू" },
+      "links": [
+        {
+          "name": "Nepal Cooperative Bank",
+          "nameNe": "नेपाल सहकारी बैङ्क",
+          "description": {
+            "en": "Banking and liquidity support for the cooperative sector.",
+            "ne": "सहकारी क्षेत्रका लागि बैङ्किङ र तरलता सहयोग।"
+          },
+          "url": "https://www.ncb.com.np"
+        }
+      ]
+    }
+  ]
+}

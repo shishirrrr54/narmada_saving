@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Placeholder portrait">
+  <rect width="400" height="300" fill="#E6F2F7" />
+  <circle cx="200" cy="118" r="52" fill="#0E5A7A" fill-opacity=".22" />
+  <path d="M104 300c0-56 43-92 96-92s96 36 96 92Z" fill="#0E5A7A" fill-opacity=".22" />
+  <text x="200" y="282" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="14" font-weight="600" fill="#475A68">PLACEHOLDER</text>
+</svg>

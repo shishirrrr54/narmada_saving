@@ -1,0 +1,26 @@
+{
+  "note": {
+    "en": "For official forms and documents, please contact the cooperative office.",
+    "ne": "आधिकारिक फारम र कागजातका लागि सहकारी कार्यालयमा सम्पर्क गर्नुहोस्।"
+  },
+  "categories": [
+    {
+      "id": "annualReports",
+      "title": { "en": "Annual Reports", "ne": "वार्षिक प्रगति प्रतिवेदन" },
+      "items": []
+    },
+    {
+      "id": "forms",
+      "title": { "en": "Forms", "ne": "फारमहरू" },
+      "items": []
+    },
+    {
+      "id": "policies",
+      "title": {
+        "en": "Cooperative Act, Rules and Internal Policies",
+        "ne": "सहकारी ऐन, नियम तथा आन्तरिक कार्यविधि"
+      },
+      "items": []
+    }
+  ]
+}
