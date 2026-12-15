@@ -274,9 +274,21 @@ Re-run it after adding pages or changing navigation, and as part of deployment.
 - Open Graph and Twitter metadata in `app/layout.tsx`
 - `schema.org` `FinancialService` JSON-LD with the cooperative's name, address and contact details
 - `app/sitemap.ts` includes static routes, service pages, rates pages, team pages and notice detail pages
-- `app/robots.ts` generates `robots.txt` and disallows `/admin` and `/api/admin`
+- `app/robots.ts` generates `robots.txt` and disallows `/admin` and `/api`
 
 Set `NEXT_PUBLIC_SITE_URL` in production so canonical URLs and the sitemap use the live domain.
+
+### Add the site to Google Search
+
+1. Deploy the website to its final public domain.
+2. Set `NEXT_PUBLIC_SITE_URL` to that exact domain, including `https://`.
+3. Open [Google Search Console](https://search.google.com/search-console), add a **Domain** or **URL-prefix** property, and choose the HTML-tag verification method.
+4. Copy only the `content="..."` verification code and set `GOOGLE_SITE_VERIFICATION` in the deployment environment.
+5. Redeploy, then verify ownership in Search Console.
+6. Submit `https://your-domain.example/sitemap.xml` under **Sitemaps**.
+7. Use **URL Inspection** for the homepage and key public pages, then click **Request indexing**.
+
+Google indexing is not immediate and usually takes several days or more.
 
 ---
 

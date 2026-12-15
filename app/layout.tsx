@@ -42,6 +42,9 @@ const description =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  verification: process.env.GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+    : undefined,
   title: {
     default: defaultTitle,
     template: "%s | Narmada Saving & Credit",
