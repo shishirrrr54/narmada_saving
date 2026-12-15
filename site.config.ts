@@ -16,7 +16,7 @@ export const siteConfig = {
     en: "Trusted savings and loan services, rooted in Bharatpur-15, Chitwan.",
     ne: "भरतपुर-१५, चितवनमा जरा गाडेको भरपर्दो बचत तथा ऋण सेवा।",
   },
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://narmada-coop.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://narmadasaving.com.np",
 
   province: { en: "Bagmati Province", ne: "बागमती प्रदेश" },
   district: { en: "Chitwan", ne: "चितवन" },
