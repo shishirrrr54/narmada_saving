@@ -83,9 +83,9 @@ export const siteConfig = {
 
   map: {
     embed:
-      "https://www.google.com/maps?q=Narmadeshor%20Tole%2C%20Bharatpur-15%2C%20Chitwan%2C%20Nepal&z=15&output=embed",
+      "https://www.google.com/maps?q=27.6586192%2C84.3695933&z=17&output=embed",
     link:
-      "https://www.google.com/maps/search/?api=1&query=Narmadeshor+Tole+Bharatpur-15+Chitwan+Nepal",
+      "https://www.google.com/maps/search/?api=1&query=27.6586192%2C84.3695933",
   },
 
   logo: {
