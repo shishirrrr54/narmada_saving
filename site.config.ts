@@ -83,9 +83,9 @@ export const siteConfig = {
 
   map: {
     embed:
-      "https://www.google.com/maps?q=27.6586192%2C84.3695933&z=17&output=embed",
+      "https://www.google.com/maps?q=27.658619%2C84.370208&z=17&output=embed",
     link:
-      "https://www.google.com/maps/search/?api=1&query=27.6586192%2C84.3695933",
+      "https://www.google.com/maps/search/?api=1&query=27.658619%2C84.370208",
   },
 
   logo: {
