@@ -82,10 +82,12 @@ export const siteConfig = {
   },
 
   map: {
+    // Verified Google Maps place listing (https://maps.app.goo.gl/3NxeuADNKTDz3yPNA)
+    // at 27.6585867, 84.3701677 — embeds the business pin, not just coordinates.
     embed:
-      "https://www.google.com/maps?q=27.658619%2C84.370208&z=17&output=embed",
+      "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sNarmada+Bachat+Tatha+Rin+Sahakari+Sastha+Ltd.!6i17",
     link:
-      "https://www.google.com/maps/search/?api=1&query=27.658619%2C84.370208",
+      "https://www.google.com/maps/search/?api=1&query=Narmada+Bachat+Tatha+Rin+Sahakari+Sastha+Ltd.&query_place_id=ChIJI_vwrab7lDkRBLvENjkd1cg",
   },
 
   logo: {
