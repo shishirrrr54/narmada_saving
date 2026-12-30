@@ -82,12 +82,12 @@ export const siteConfig = {
   },
 
   map: {
-    // Verified Google Maps place listing (https://maps.app.goo.gl/3NxeuADNKTDz3yPNA)
-    // at 27.6585867, 84.3701677 — embeds the business pin, not just coordinates.
+    // Exact Google Maps place from https://maps.app.goo.gl/3NxeuADNKTDz3yPNA
+    // ("Narmada Bachat Tatha Rin Sahakari Sastha Ltd.", 27.6585867, 84.3701677).
+    // Pinned to the place CID so the iframe always shows this specific listing.
     embed:
-      "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sNarmada+Bachat+Tatha+Rin+Sahakari+Sastha+Ltd.!6i17",
-    link:
-      "https://www.google.com/maps/search/?api=1&query=Narmada+Bachat+Tatha+Rin+Sahakari+Sastha+Ltd.&query_place_id=ChIJI_vwrab7lDkRBLvENjkd1cg",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.89920956101!2d84.3701677!3d27.6585867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3994fba6adf0fb23%3A0xc8d51d3936c4bb04!2sNarmada+Bachat+Tatha+Rin+Sahakari+Sastha+Ltd.!5e0!3m2!1sen!2snp!4v1798618000000!5m2!1sen!2snp",
+    link: "https://maps.app.goo.gl/3NxeuADNKTDz3yPNA",
   },
 
   logo: {
