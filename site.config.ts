@@ -82,12 +82,13 @@ export const siteConfig = {
   },
 
   map: {
-    // Exact Google Maps place from https://maps.app.goo.gl/3NxeuADNKTDz3yPNA
+    // Exact Google Maps place from https://maps.app.goo.gl/gyCBNK7q3SGzmpmRA
     // ("Narmada Bachat Tatha Rin Sahakari Sastha Ltd.", 27.6585867, 84.3701677).
-    // Pinned to the place CID so the iframe always shows this specific listing.
+    // Close-up view (~240 m span) pinned to the place CID so the iframe always
+    // shows this specific listing and its business card.
     embed:
-      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.89920956101!2d84.3701677!3d27.6585867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3994fba6adf0fb23%3A0xc8d51d3936c4bb04!2sNarmada+Bachat+Tatha+Rin+Sahakari+Sastha+Ltd.!5e0!3m2!1sen!2snp!4v1798618000000!5m2!1sen!2snp",
-    link: "https://maps.app.goo.gl/3NxeuADNKTDz3yPNA",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d239.50596056145636!2d84.370105!3d27.658502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3994fba6adf0fb23%3A0xc8d51d3936c4bb04!2sNarmada+Bachat+Tatha+Rin+Sahakari+Sastha+Ltd.!5e0!3m2!1sen!2snp!4v1798618000000!5m2!1sen!2snp",
+    link: "https://maps.app.goo.gl/gyCBNK7q3SGzmpmRA",
   },
 
   logo: {
